@@ -1,0 +1,67 @@
+{
+ "rows": 5172,
+ "copies_removed": 541,
+ "test": 927,
+ "cross_validation": {
+  "Always “not spam”": {
+   "f1": [
+    0.0,
+    0.0
+   ],
+   "accuracy": [
+    0.6844,
+    0.0004
+   ]
+  },
+  "Nearest neighbours": {
+   "f1": [
+    0.7728,
+    0.0223
+   ],
+   "accuracy": [
+    0.845,
+    0.0159
+   ]
+  },
+  "Naive Bayes": {
+   "f1": [
+    0.9109,
+    0.0109
+   ],
+   "accuracy": [
+    0.9411,
+    0.0077
+   ]
+  },
+  "Linear SVM": {
+   "f1": [
+    0.964,
+    0.0039
+   ],
+   "accuracy": [
+    0.9771,
+    0.0025
+   ]
+  }
+ },
+ "chosen": "Linear SVM",
+ "test_scores": {
+  "accuracy": 0.9817,
+  "balanced_accuracy": 0.9792,
+  "precision": 0.9693,
+  "recall": 0.9726,
+  "f1": 0.9709,
+  "roc_auc": 0.9961,
+  "confusion": [
+   [
+    626,
+    9
+   ],
+   [
+    8,
+    284
+   ]
+  ],
+  "always_no_accuracy": 0.685
+ }
+}

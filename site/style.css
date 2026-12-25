@@ -1,0 +1,239 @@
+@font-face {
+  font-family: "Schibsted Grotesk";
+  src: url("fonts/schibsted-grotesk.woff2") format("woff2");
+  font-weight: 400 900;
+  font-display: swap;
+}
+
+:root {
+  --ground: #e6edf9;
+  --ink: #1c1b3a;
+  --soft: #535a7d;
+  --rule: #c3cfe6;
+  --plain: #9fadcd;
+  --point: #d9432a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--ground);
+  color: var(--ink);
+  font: 1.0625rem/1.55 "Schibsted Grotesk", system-ui, sans-serif;
+}
+
+h1,
+h2,
+h3,
+p,
+dl,
+dd {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-underline-offset: 0.2em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--point);
+  outline-offset: 3px;
+}
+
+main,
+footer {
+  max-width: 70rem;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+header {
+  display: grid;
+  gap: 0.6rem;
+  padding: 3rem 0 1rem;
+}
+
+header p {
+  max-width: 58ch;
+}
+
+h1 {
+  font-size: clamp(3.5rem, 10vw, 6rem);
+  font-weight: 900;
+  line-height: 0.95;
+  letter-spacing: -0.05em;
+}
+
+h2 {
+  margin-top: 3rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid var(--ink);
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.entry {
+  display: grid;
+  grid-template-columns: minmax(0, 24rem) minmax(0, 1fr);
+  gap: 1rem 3.5rem;
+  padding: 2rem 0;
+}
+
+.entry + .entry {
+  border-top: 1px solid var(--rule);
+}
+
+h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.55rem;
+  font-weight: 750;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+.caption {
+  margin-bottom: 0.7rem;
+  color: var(--soft);
+}
+
+.bars {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.bar {
+  display: grid;
+  grid-template-columns: 11.5rem minmax(0, 1fr) 7.5rem;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.track {
+  height: 1.15rem;
+}
+
+.track i {
+  display: block;
+  min-width: 2px;
+  height: 100%;
+  border-radius: 0 4px 4px 0;
+  background: var(--plain);
+}
+
+.point {
+  font-weight: 700;
+}
+
+.point .track i {
+  background: var(--point);
+}
+
+.value {
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.group + .group {
+  margin-top: 1.1rem;
+}
+
+.group h4 {
+  margin: 0 0 0.35rem;
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+
+svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+svg text {
+  fill: var(--soft);
+  font-size: 13px;
+  font-variant-numeric: tabular-nums;
+}
+
+svg .strong {
+  fill: var(--ink);
+  font-weight: 700;
+}
+
+.grid {
+  stroke: var(--rule);
+}
+
+.line {
+  fill: none;
+  stroke: var(--plain);
+  stroke-width: 2;
+}
+
+.line.real {
+  stroke: var(--point);
+}
+
+.dot {
+  fill: var(--plain);
+  stroke: var(--ground);
+  stroke-width: 2;
+}
+
+.dot.real {
+  fill: var(--point);
+}
+
+.people {
+  max-width: 34rem;
+}
+
+.people rect {
+  fill: var(--plain);
+}
+
+.people .missed {
+  fill: var(--point);
+}
+
+dt {
+  font-weight: 700;
+}
+
+dd + dt {
+  margin-top: 0.8rem;
+}
+
+footer {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  padding-bottom: 3rem;
+  border-top: 1px solid var(--rule);
+  color: var(--soft);
+}
+
+@media (max-width: 56rem) {
+  .entry {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 36rem) {
+  .bar {
+    grid-template-columns: minmax(0, 1fr) max-content;
+    gap: 0 0.75rem;
+  }
+
+  .bar .track {
+    grid-area: 2 / 1 / 3 / 3;
+  }
+
+  svg text {
+    font-size: 16px;
+  }
+}

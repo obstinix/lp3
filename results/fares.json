@@ -1,0 +1,43 @@
+{
+ "rows": 199999,
+ "used": 192949,
+ "test": 38590,
+ "first_year": 2009,
+ "last_year": 2015,
+ "distance_fare_correlation": 0.8738,
+ "cross_validation": {
+  "Always the median fare": {
+   "mae": [
+    5.3534,
+    0.0399
+   ]
+  },
+  "Linear regression": {
+   "mae": [
+    2.2299,
+    0.0167
+   ]
+  },
+  "Random forest": {
+   "mae": [
+    1.7298,
+    0.0148
+   ]
+  },
+  "Gradient boosting": {
+   "mae": [
+    1.7099,
+    0.0252
+   ]
+  }
+ },
+ "chosen": "Gradient boosting",
+ "test_scores": {
+  "mae": 1.6591,
+  "rmse": 4.291,
+  "r2": 0.8076,
+  "mae_up_to_22_dollars": 1.3466,
+  "mae_above_22_dollars": 5.0289,
+  "share_above_22_dollars": 0.0849
+ }
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>lp3 results</title>
+    <meta name="description" content="Results of five data studies, five algorithm programs and a few smart contracts, with what each one really shows." />
+    <meta name="theme-color" content="#e6edf9" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>lp3</h1>
+        <p>Five data studies, five algorithms and four small ledger programs, each with what it really shows. Every number comes from running the code.</p>
+        <p><a href="https://github.com/obstinix/lp3">Code, data and tests on GitHub</a></p>
+      </header>
+      <h2>Data studies</h2>
+      <div id="studies"><p role="status">Loading results…</p></div>
+      <h2>Algorithms</h2>
+      <div id="algorithms"></div>
+      <h2>Smart contracts</h2>
+      <section class="entry">
+        <div>
+          <h3>Tested locally, not deployed</h3>
+          <p>Three Solidity contracts for Ethereum and one registry for Hyperledger Fabric. The Fabric program was tested against a stand-in for the ledger, not on a real network.</p>
+        </div>
+        <dl>
+          <dt>Bank</dt>
+          <dd>Keeps a balance per account. The tests include an attacker that tries to withdraw again while being paid, and gets nothing extra.</dd>
+          <dt>Student registry</dt>
+          <dd>Stores records that only its owner can change. The owner can withdraw Ether that was sent to it by mistake.</dd>
+          <dt>Simple storage</dt>
+          <dd>Stores one number.</dd>
+          <dt>Student registry for Fabric</dt>
+          <dd>The same idea on a private ledger, with duplicate and missing records refused.</dd>
+        </dl>
+      </section>
+    </main>
+    <footer>
+      <p>The diabetes study is a programming example, not a medical tool.</p>
+    </footer>
+    <noscript>The charts need JavaScript. The same numbers are in the README on GitHub.</noscript>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>

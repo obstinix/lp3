@@ -1,0 +1,113 @@
+{
+ "rows": 768,
+ "test": 154,
+ "zeros_treated_as_missing": {
+  "Glucose": 5,
+  "BloodPressure": 35,
+  "SkinThickness": 227,
+  "Insulin": 374,
+  "BMI": 11
+ },
+ "cross_validation": {
+  "Always “no diabetes”": {
+   "roc_auc": [
+    0.5,
+    0.0
+   ],
+   "accuracy": [
+    0.6515,
+    0.0022
+   ]
+  },
+  "1 nearest neighbour": {
+   "roc_auc": [
+    0.6568,
+    0.0316
+   ],
+   "accuracy": [
+    0.6896,
+    0.0328
+   ]
+  },
+  "5 nearest neighbours": {
+   "roc_auc": [
+    0.7921,
+    0.0432
+   ],
+   "accuracy": [
+    0.7391,
+    0.0446
+   ]
+  },
+  "11 nearest neighbours": {
+   "roc_auc": [
+    0.825,
+    0.0363
+   ],
+   "accuracy": [
+    0.7622,
+    0.0376
+   ]
+  },
+  "21 nearest neighbours": {
+   "roc_auc": [
+    0.8321,
+    0.0348
+   ],
+   "accuracy": [
+    0.7681,
+    0.0321
+   ]
+  },
+  "31 nearest neighbours": {
+   "roc_auc": [
+    0.8307,
+    0.0336
+   ],
+   "accuracy": [
+    0.7703,
+    0.0328
+   ]
+  },
+  "51 nearest neighbours": {
+   "roc_auc": [
+    0.8328,
+    0.032
+   ],
+   "accuracy": [
+    0.7612,
+    0.0272
+   ]
+  },
+  "Logistic regression": {
+   "roc_auc": [
+    0.8417,
+    0.03
+   ],
+   "accuracy": [
+    0.784,
+    0.031
+   ]
+  }
+ },
+ "chosen": "Logistic regression",
+ "test_scores": {
+  "accuracy": 0.7078,
+  "balanced_accuracy": 0.66,
+  "precision": 0.6,
+  "recall": 0.5,
+  "f1": 0.5455,
+  "roc_auc": 0.813,
+  "confusion": [
+   [
+    82,
+    18
+   ],
+   [
+    27,
+    27
+   ]
+  ],
+  "always_no_accuracy": 0.6494
+ }
+}

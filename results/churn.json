@@ -1,0 +1,82 @@
+{
+ "rows": 10000,
+ "test": 2000,
+ "cross_validation": {
+  "Always “stays”": {
+   "roc_auc": [
+    0.5,
+    0.0
+   ],
+   "accuracy": [
+    0.7963,
+    0.0
+   ],
+   "recall": [
+    0.0,
+    0.0
+   ]
+  },
+  "Logistic regression": {
+   "roc_auc": [
+    0.7628,
+    0.0222
+   ],
+   "accuracy": [
+    0.8105,
+    0.0075
+   ],
+   "recall": [
+    0.2141,
+    0.0289
+   ]
+  },
+  "Neural network": {
+   "roc_auc": [
+    0.8404,
+    0.0206
+   ],
+   "accuracy": [
+    0.849,
+    0.0086
+   ],
+   "recall": [
+    0.4055,
+    0.0363
+   ]
+  },
+  "Gradient boosting": {
+   "roc_auc": [
+    0.8648,
+    0.0124
+   ],
+   "accuracy": [
+    0.8636,
+    0.0087
+   ],
+   "recall": [
+    0.4693,
+    0.033
+   ]
+  }
+ },
+ "chosen": "Gradient boosting",
+ "test_scores": {
+  "accuracy": 0.8685,
+  "balanced_accuracy": 0.7236,
+  "precision": 0.7927,
+  "recall": 0.4791,
+  "f1": 0.5972,
+  "roc_auc": 0.8687,
+  "confusion": [
+   [
+    1542,
+    51
+   ],
+   [
+    212,
+    195
+   ]
+  ],
+  "always_no_accuracy": 0.7965
+ }
+}
