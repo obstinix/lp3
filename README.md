@@ -4,7 +4,7 @@ Five data studies, five algorithm programs, three Solidity contracts and a Hyper
 
 ![Results page: taxi fares and spam detection](assets/screenshots/results-page.png)
 
-[Demo video](https://github.com/obstinix/lp3/releases/download/v2.0.0/lp3-demo.mp4)
+[Results page](https://lp3-beta.vercel.app) | [Demo video](https://github.com/obstinix/lp3/releases/download/v2.0.0/lp3-demo.mp4)
 
 | Folder | Contents | Needs |
 |---|---|---|
