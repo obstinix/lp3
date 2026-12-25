@@ -4,7 +4,7 @@ Five data studies, five algorithm programs, three Solidity contracts and a Hyper
 
 ![Results page: taxi fares and spam detection](assets/screenshots/results-page.png)
 
-[Demo video](https://github.com/obstinix/lp3/releases/download/v1.0.0/lp3-demo.mp4)
+[Demo video](https://github.com/obstinix/lp3/releases/download/v2.0.0/lp3-demo.mp4)
 
 | Folder | Contents | Needs |
 |---|---|---|
@@ -101,4 +101,4 @@ The algorithm tests compare knapsack with every possible combination, check that
 
 ## Data sources
 
-The CSV files are widely shared teaching datasets: [Uber fares](https://www.kaggle.com/datasets/yasserh/uber-fares-dataset), [spam word counts](https://www.kaggle.com/datasets/balaka18/email-spam-classification-dataset-csv), [bank customers](https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling), [diabetes](https://www.kaggle.com/datasets/uciml/pima-indians-diabetes-database) and [sales orders](https://www.kaggle.com/datasets/kyanyoga/sample-sales-data). They were not checked against the originals.
+The CSV files are widely shared teaching datasets: [Uber fares](https://www.kaggle.com/datasets/yasserh/uber-fares-dataset), [spam word counts](https://www.kaggle.com/datasets/balaka18/email-spam-classification-dataset-csv), [bank customers](https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling), [diabetes](https://www.openml.org/d/37) and [sales orders](https://www.kaggle.com/datasets/kyanyoga/sample-sales-data). They were not checked against the originals.
