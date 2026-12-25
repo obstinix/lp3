@@ -101,4 +101,4 @@ The algorithm tests compare knapsack with every possible combination, check that
 
 ## Data sources
 
-The CSV files are widely shared teaching datasets: [Uber fares](https://www.kaggle.com/datasets/yasserh/uber-fares-dataset), [spam word counts](https://www.kaggle.com/datasets/balaka18/email-spam-classification-dataset-csv), [bank customers](https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling), [diabetes](https://www.openml.org/d/37) and [sales orders](https://www.kaggle.com/datasets/kyanyoga/sample-sales-data). They were not checked against the originals.
+The CSV files are widely shared teaching datasets: [Uber fares](https://www.kaggle.com/datasets/yasserh/uber-fares-dataset), [spam word counts](https://www.kaggle.com/datasets/balaka18/email-spam-classification-dataset-csv), [bank customers](https://www.kaggle.com/datasets/shrutimechlearn/churn-modelling), [diabetes](https://www.openml.org/d/37) and [sales orders](https://www.kaggle.com/datasets/kyanyoga/sample-sales-data). The diabetes file is identical to its source. The others were not compared.
